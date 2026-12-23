@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:H;src:url(../fonts/StackSansHeadline-Variable.woff2);font-weight:200 700}
+@font-face{font-family:T;src:url(../fonts/StackSansText-Variable.woff2);font-weight:200 700}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:#fff;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+#c{position:relative;width:1080px;height:1350px;overflow:hidden;color:#2a2a2a;font-family:T}
+canvas{position:absolute;left:0;top:0;width:1080px;height:1350px}
+.a{position:absolute;white-space:nowrap}
+h1{position:absolute;left:60px;top:54px;font:350 80px/1.03 H;letter-spacing:-.038em;white-space:nowrap}
+.src{position:absolute;left:62px;bottom:50px;font:400 32px/1.25 T;letter-spacing:-.012em;color:#5a6272;white-space:nowrap}
+.logo{position:absolute;right:62px;bottom:52px;width:240px}
+.big{font:300 128px/.9 H;letter-spacing:-.05em}
+.t{font:400 36px/1.22 T;letter-spacing:-.018em}
+.ic{border-radius:24%;display:grid;place-items:center;overflow:hidden}
+@font-face{font-family:S;src:url(../fonts/NothingYouCouldDo-Regular.woff2)}h1{font-size:96px;line-height:1.0;font-weight:350;top:50px}.hw{margin-left:.1em;font-family:S;color:#005cff;letter-spacing:-.02em;font-weight:400;-webkit-text-stroke:1.6px #005cff}.eyes{position:absolute;z-index:1}.sc{position:absolute;left:0;top:0;width:1080px;height:1350px;font-family:T;color:#2a2a2a}#film{position:relative;width:1080px;height:1350px;overflow:hidden}.bar{position:absolute;left:0;top:1206px;width:1080px;height:144px;background:#fff}.bar:before{content:'';position:absolute;left:0;top:-56px;width:1080px;height:57px;background:linear-gradient(rgba(255,255,255,0),#fff)}</style><div id="film"></div><div class="bar"><div id="tag" class="a" style="left:62px;top:20px;font:400 40px/1.14 T;letter-spacing:-.02em"></div><img class="logo" style="bottom:auto;top:40px;width:250px" src="../logos/keenable/keenable-logo-color.svg"></div><script src="film.js"></script><script>const a=new Audio("music.wav");addEventListener("click",()=>a.paused?a.play():a.pause());(async function f(){await renderAt(Math.min(a.currentTime,DUR-.01));requestAnimationFrame(f)})()</script>

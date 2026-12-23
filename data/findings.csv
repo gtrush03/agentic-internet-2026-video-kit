@@ -1,0 +1,31 @@
+finding,item,value,unit,note
+1 sites,LinkedIn,11.5,%,"share of agent searches with the site in the top 10 results, Keenable, 2026"
+1 sites,Wikipedia,7.6,%,"share of agent searches with the site in the top 10 results, Keenable, 2026"
+1 sites,GitHub,5.7,%,"share of agent searches with the site in the top 10 results, Keenable, 2026"
+1 sites,Yahoo,4.7,%,"share of agent searches with the site in the top 10 results, Keenable, 2026"
+2 topics,Companies,24.6,%,"share of agent searches on Keenable, July to Dec 2026"
+2 topics,News,11.7,%,"share of agent searches on Keenable, July to Dec 2026"
+2 topics,People,9.6,%,"share of agent searches on Keenable, July to Dec 2026"
+2 topics,Products,9.4,%,"share of agent searches on Keenable, July to Dec 2026"
+2 topics,Docs,8.2,%,"share of agent searches on Keenable, July to Dec 2026"
+2 topics,Code,4.2,%,"share of agent searches on Keenable, July to Dec 2026"
+2 topics,Prices,4.0,%,"share of agent searches on Keenable, July to Dec 2026"
+2 topics,Everything else,28.3,%,"share of agent searches on Keenable, July to Dec 2026"
+3 lists,best X lists read,404854,lists,2026
+3 lists,written by a company on the list,19.9,%,of the lists agents see
+3 lists,"of those, rank themselves #1",85.0,%,
+3 lists,written by a company on the list: Marketing,32.9,%,by category
+3 lists,written by a company on the list: B2B services,31.6,%,by category
+3 lists,written by a company on the list: AI tools,30.0,%,by category
+3 lists,written by a company on the list: General software,25.5,%,by category
+3 lists,"written by a company on the list: Finance, HR, ops",24.1,%,by category
+3 lists,written by a company on the list: Dev and IT,20.7,%,by category
+3 lists,written by a company on the list: Consumer,4.2,%,by category
+4 robots,sites that block AI training bots,17.1,%,"robots.txt of 5,445 sites"
+4 robots,sites that block AI search bots,4.0,%,"robots.txt of 5,445 sites"
+4 robots,training blocks that come from Cloudflare managed robots.txt,29.4,%,
+5 rules,repos read,9959,repos,CLAUDE.md and AGENTS.md
+5 rules,lines found in just one repo,92.05,%,exact wording
+6 em dash,"peak, Oct 2026",28.4,%,of web pages
+6 em dash,pages written Oct and Nov 2026,23.6,%,
+6 em dash,pages from 2022,26.3,%,
